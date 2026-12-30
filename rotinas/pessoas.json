@@ -134,6 +134,13 @@
         "~ Brunno González 🤖"
       ],
       "_evidencia": "nome identico, emoji incluso; a variante so carrega o marcador '~' + narrow-nbsp de contato nao salvo"
+    },
+    {
+      "nome": "Fabricio Feitosa | Cigano.agi",
+      "variantes": [
+        "Fabricio Feitosa"
+      ],
+      "_evidencia": "nome de perfil ('Fabricio Feitosa') é prefixo exato do nome da agenda ('Fabricio Feitosa | Cigano.agi'), mesmo padrão do Felipe Postigo. Apareceu na lista de desconhecidos do sync em 30/12/2026"
     }
   ],
   "_pendentes": [
